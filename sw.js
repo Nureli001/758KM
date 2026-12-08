@@ -1,4 +1,4 @@
-const CACHE = 'km758-v1';
+const CACHE = 'km758-v2';
 const FILES = ['./', './index.html', './manifest.json', './icon.svg'];
 
 self.addEventListener('install', e => {
